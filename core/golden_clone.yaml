@@ -169,9 +169,4 @@
           - "================================================"
           - "You can access the VM via SSH at: ssh user@{{ new_vm_ip }}"
           - "================================================"
-    - name: Save VM IP to fact_cache
-      set_fact:
-        created_vm_ip: "{{ new_vm_ip }}"
-        cacheable: yes
-      delegate_to: localhost
 
